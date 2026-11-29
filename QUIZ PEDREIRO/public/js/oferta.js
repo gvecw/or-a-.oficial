@@ -246,7 +246,8 @@
     const baseHref = checkoutBtn.getAttribute('href');
     const qs = window.location.search.replace(/^\?/, '');
     if (qs && baseHref && baseHref !== '#') {
-      checkoutBtn.setAttribute('href', `${baseHref}&${qs}`);
+      const sep = baseHref.includes('?') ? '&' : '?';
+      checkoutBtn.setAttribute('href', `${baseHref}${sep}${qs}`);
     }
   }
 })();
