@@ -240,14 +240,15 @@
     renderSearch('parede');
   }
 
-  // Preserva parâmetros UTM da URL atual no botão de compra do card de R$ 27
-  const checkoutBtn = document.querySelector('#oferta .plano a[data-checkout="completo"]');
-  if (checkoutBtn) {
-    const baseHref = checkoutBtn.getAttribute('href');
-    const qs = window.location.search.replace(/^\?/, '');
-    if (qs && baseHref && baseHref !== '#') {
-      const sep = baseHref.includes('?') ? '&' : '?';
-      checkoutBtn.setAttribute('href', `${baseHref}${sep}${qs}`);
-    }
+  // Preserva parâmetros UTM da URL atual em todos os botões de checkout
+  const qs = window.location.search.replace(/^\?/, '');
+  if (qs) {
+    document.querySelectorAll('a[data-checkout="completo"]').forEach((btn) => {
+      const baseHref = btn.getAttribute('href');
+      if (baseHref && baseHref !== '#') {
+        const sep = baseHref.includes('?') ? '&' : '?';
+        btn.setAttribute('href', `${baseHref}${sep}${qs}`);
+      }
+    });
   }
 })();
