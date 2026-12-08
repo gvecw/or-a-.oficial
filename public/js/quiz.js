@@ -105,9 +105,9 @@
             <div class="cel-ilha"></div>
             <div class="cel-status"><span>9:41</span><span>5G 100%</span></div>
             <div class="cel-zap-h">
-              <div class="cel-av">DM</div>
+              <div class="cel-av">DC</div>
               <div>
-                <div class="cel-nome">Dona Maria</div>
+                <div class="cel-nome">Dona Célia</div>
                 <div class="cel-on">online</div>
               </div>
             </div>
@@ -116,18 +116,18 @@
             <div class="msg-pdf">
               <div class="msg-pdf-card">
                 <div class="msg-pdf-head">Carlos Souza Pedreiro</div>
-                <div class="msg-pdf-num">ORÇAMENTO Nº 0031</div>
-                <div class="msg-pdf-row"><span>Levantar parede · 25 m²</span><span>R$ 1.625</span></div>
-                <div class="msg-pdf-row"><span>Reboco de parede · 25 m²</span><span>R$ 1.125</span></div>
-                <div class="msg-pdf-tot"><span>TOTAL</span><span>R$ 2.750</span></div>
+                <div class="msg-pdf-num">ORÇAMENTO Nº 0047</div>
+                <div class="msg-pdf-row"><span>Assentar piso · 38 m²</span><span>R$ 1.710</span></div>
+                <div class="msg-pdf-row"><span>Rodapé · 26 m</span><span>R$ 312</span></div>
+                <div class="msg-pdf-tot"><span>TOTAL</span><span>R$ 2.022</span></div>
               </div>
               <div class="msg-pdf-meta">
-                <span>Orcamento-0031.pdf · 1 página · PDF</span>
+                <span>Orcamento-0047.pdf · 1 página · PDF</span>
                 <span>17:30</span>
               </div>
             </div>
             <div class="msg-zap eu">
-              Bom dia, Dona Maria! Segue o orçamento detalhado 🙂
+              Bom dia, Dona Célia! Segue o orçamento detalhado 🙂
               <span class="msg-hora">17:30</span>
             </div>
             <div class="msg-zap cli">
@@ -164,13 +164,13 @@
                 <span style="font-family:'Barlow',sans-serif;font-weight:800;letter-spacing:.01em;">Orçaí</span>
               </div>
               <div class="hst-cli">
-                <span>Orçamento pra Dona Maria</span>
-                <span class="hst-pronto">✓ pronto em 0:40</span>
+                <span>Orçamento pra Dona Célia</span>
+                <span class="hst-pronto">✓ feito por voz</span>
               </div>
-              <div class="hst-linha"><span>Levantar parede 45 m²</span><b>R$ 2.925</b></div>
-              <div class="hst-linha"><span>Reboco 45 m²</span><b>R$ 2.025</b></div>
-              <div class="hst-mat"><span>📦 Material da parede</span><b>591 blocos · 32 sacos</b></div>
-              <div class="hst-tot"><span>TOTAL</span><b>R$ 4.950</b></div>
+              <div class="hst-linha"><span>Assentar piso 38 m²</span><b>R$ 1.710</b></div>
+              <div class="hst-linha"><span>Rodapé 26 m</span><b>R$ 312</b></div>
+              <div class="hst-mat"><span>📦 Material do piso</span><b>42 m² de piso · 9 sacos</b></div>
+              <div class="hst-tot"><span>TOTAL</span><b>R$ 2.022</b></div>
             </figcaption>
           </figure>
           <button type="button" id="qz-start" class="qz-cta pulsa">AVANÇAR</button>
